@@ -1,0 +1,1 @@
+port = 8501  -o ec2_setup.sh https://gist.githubusercontent.com/raw/ec2_setup.sh
